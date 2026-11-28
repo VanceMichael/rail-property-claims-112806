@@ -39,5 +39,45 @@
     "delegate": "D1",
     "tags": [],
     "state": "revoked"
+  },
+  {
+    "key": "DEC4",
+    "claim": "C7",
+    "tag": "F4",
+    "state": "confirmed",
+    "at": "2026-12-12T09:30:00Z"
+  },
+  {
+    "key": "DEC8",
+    "claim": "C8",
+    "tag": "F3",
+    "state": "confirmed",
+    "at": "2026-12-13T07:15:00Z"
+  },
+  {
+    "key": "DEC9",
+    "claim": "C8",
+    "tag": "F3",
+    "state": "under_review",
+    "at": "2026-12-13T10:40:00Z",
+    "replaces": "DEC8"
+  },
+  {
+    "key": "C9",
+    "claimant": "P2",
+    "journey": "J9",
+    "tags": [
+      "F5"
+    ],
+    "proofs": {
+      "F5": "green-round"
+    }
+  },
+  {
+    "key": "DEC7",
+    "claim": "C9",
+    "tag": "F5",
+    "state": "confirmed",
+    "at": "2026-12-13T07:20:00Z"
   }
 ]

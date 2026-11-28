@@ -32,5 +32,64 @@
       "verified": false
     }
   ],
-  "custodyRule": "实际收件和发出确认分别以对应保管点记录为准，不允许用同旅程或描述自动合并保管标签。"
+  "custodyRule": "实际收件和发出确认分别以对应保管点记录为准，不允许用同旅程或描述自动合并保管标签。",
+  "sites": [
+    "S1",
+    "S2",
+    "S4"
+  ],
+  "custodyEvents": [
+    {
+      "ref": "SEND7",
+      "type": "dispatch",
+      "site": "S2",
+      "destination": "CARRIER",
+      "tracking": "RC7",
+      "tags": [
+        "F4"
+      ],
+      "at": "2026-12-12T10:00:00Z"
+    },
+    {
+      "ref": "ACK7",
+      "type": "stockReceipt",
+      "site": "S2",
+      "tracking": "RC7",
+      "tags": [
+        "F4"
+      ],
+      "at": "2026-12-13T10:15:00Z"
+    },
+    {
+      "ref": "ACK8",
+      "type": "stockReceipt",
+      "site": "S4",
+      "tracking": "RC8",
+      "tags": [
+        "F3"
+      ],
+      "at": "2026-12-13T11:15:00Z"
+    },
+    {
+      "ref": "SEND9",
+      "type": "dispatch",
+      "site": "S1",
+      "destination": "S4",
+      "transfer": "TR9",
+      "tags": [
+        "F5"
+      ],
+      "at": "2026-12-14T08:00:00Z"
+    },
+    {
+      "ref": "ACK9",
+      "type": "stockReceipt",
+      "site": "S4",
+      "transfer": "TR9",
+      "tags": [
+        "F5"
+      ],
+      "at": "2026-12-14T09:40:00Z"
+    }
+  ]
 }
