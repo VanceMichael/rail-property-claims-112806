@@ -38,6 +38,45 @@
         ]
       ],
       "notes": "承运退站不代表已经上架，入库由本地确认。"
+    },
+    {
+      "method": "GET",
+      "path": "/carrier/parcels/RC8",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "tracking": "RC8",
+            "tags": [
+              "F3",
+              "F5"
+            ],
+            "state": "collected"
+          }
+        ],
+        [
+          200,
+          {
+            "tracking": "RC8",
+            "tags": [
+              "F3",
+              "F5"
+            ],
+            "state": "partly_returned",
+            "returned": [
+              {
+                "tag": "F3",
+                "site": "S4"
+              }
+            ],
+            "onWay": [
+              "F5"
+            ]
+          }
+        ]
+      ],
+      "notes": "另一份拆件回报可变更一件的实际退回地址而保留同包另一件在途。"
     }
   ]
 }
