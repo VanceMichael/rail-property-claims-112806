@@ -1,0 +1,43 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/carrier/parcels/RC7",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "tracking": "RC7",
+            "tags": [
+              "F4"
+            ],
+            "state": "collected"
+          }
+        ],
+        [
+          200,
+          {
+            "tracking": "RC7",
+            "tags": [
+              "F4"
+            ],
+            "state": "intercept_pending"
+          }
+        ],
+        [
+          200,
+          {
+            "tracking": "RC7",
+            "tags": [
+              "F4"
+            ],
+            "state": "returned_to_site",
+            "site": "S2"
+          }
+        ]
+      ],
+      "notes": "承运退站不代表已经上架，入库由本地确认。"
+    }
+  ]
+}

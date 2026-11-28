@@ -1,0 +1,36 @@
+{
+  "objects": [
+    {
+      "tag": "F3",
+      "site": "S1",
+      "kind": "case",
+      "keyPrivate": "blue-square",
+      "journey": "J9"
+    },
+    {
+      "tag": "F4",
+      "site": "S2",
+      "kind": "pouch",
+      "keyPrivate": "side-zip",
+      "journey": "J9"
+    },
+    {
+      "tag": "F5",
+      "site": "S1",
+      "kind": "case",
+      "keyPrivate": "green-round",
+      "journey": "J9"
+    }
+  ],
+  "pairs": [
+    {
+      "key": "link-1",
+      "tags": [
+        "F3",
+        "F4"
+      ],
+      "verified": false
+    }
+  ],
+  "custodyRule": "实际收件和发出确认分别以对应保管点记录为准，不允许用同旅程或描述自动合并保管标签。"
+}

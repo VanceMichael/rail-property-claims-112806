@@ -1,0 +1,43 @@
+[
+  {
+    "key": "C7",
+    "claimant": "P1",
+    "journey": "J9",
+    "tags": [
+      "F3",
+      "F4"
+    ],
+    "proofs": {
+      "F3": "blue-square",
+      "F4": "side-zip"
+    }
+  },
+  {
+    "key": "C8",
+    "claimant": "P2",
+    "journey": "J9",
+    "tags": [
+      "F3"
+    ],
+    "proofs": {
+      "F3": "blue-square"
+    }
+  },
+  {
+    "key": "D2",
+    "claim": "C7",
+    "delegate": "D1",
+    "tags": [
+      "F4"
+    ],
+    "state": "valid"
+  },
+  {
+    "key": "D3",
+    "replaces": "D2",
+    "claim": "C7",
+    "delegate": "D1",
+    "tags": [],
+    "state": "revoked"
+  }
+]
