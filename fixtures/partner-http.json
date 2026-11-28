@@ -52,7 +52,8 @@
               "F3",
               "F5"
             ],
-            "state": "collected"
+            "state": "collected",
+            "observedAt": "2026-12-13T08:30:00Z"
           }
         ],
         [
@@ -72,7 +73,8 @@
             ],
             "onWay": [
               "F5"
-            ]
+            ],
+            "observedAt": "2026-12-13T11:05:00Z"
           }
         ]
       ],

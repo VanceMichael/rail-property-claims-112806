@@ -20,6 +20,13 @@
       "kind": "case",
       "keyPrivate": "green-round",
       "journey": "J9"
+    },
+    {
+      "tag": "F6",
+      "site": "S1",
+      "kind": "coat",
+      "keyPrivate": "red-circle",
+      "journey": "J10"
     }
   ],
   "pairs": [
@@ -77,7 +84,7 @@
       "destination": "S4",
       "transfer": "TR9",
       "tags": [
-        "F5"
+        "F6"
       ],
       "at": "2026-12-14T08:00:00Z"
     },
@@ -87,7 +94,7 @@
       "site": "S4",
       "transfer": "TR9",
       "tags": [
-        "F5"
+        "F6"
       ],
       "at": "2026-12-14T09:40:00Z"
     }
